@@ -50,8 +50,7 @@ flowchart LR
     G -.-> C
     G -.-> D
     G -.-> E
-
-
+```
 
 ### Product examples at a glance
 
@@ -260,7 +259,7 @@ def create_order(request, idempotency_key, store):
 
     order = validate_and_build_order(request)
     return store.save_once(order, idempotency_key)
-
+```
 
 
 **5. What is a microservice?**
@@ -304,7 +303,7 @@ An auxiliary data structure that speeds selected queries at the cost of storage 
 ```sql
 CREATE INDEX idx_events_user_time
     ON playback_events (user_id, occurred_at);
-
+```
 
 
 **4. What is normalization?**
@@ -713,7 +712,7 @@ Order, inventory, and delivery measures can reveal bottlenecks, but decisions sh
 
 Prefer aggregation, coarse precision, short retention, access controls, and a clear purpose; avoid exposing individual movement unnecessarily.
 
-## 16. Multimedia and digital conten
+## 16. Multimedia and digital content
 
 
 **1. What is a codec?**
@@ -1204,10 +1203,10 @@ flowchart TB
     SEC -.-> DB
     SEC -.-> Q
     SEC -.-> D
+```
 
 
-
-### Interview answer checklis
+### Interview answer checklist
 
 
 - **Clarify the goal:** Who is the user, and what outcome matters?
@@ -1225,7 +1224,7 @@ flowchart TB
 - [PostgreSQL documentation](https://www.postgresql.org/docs/) — relational database reference
 - [Kubernetes documentation](https://kubernetes.io/docs/) — container orchestration reference
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — practical application security guidance
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — cybersecurity risk managemen
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — cybersecurity risk management
 
 - [W3C Web Accessibility Initiative](https://www.w3.org/WAI/) — accessibility standards and resources
 
